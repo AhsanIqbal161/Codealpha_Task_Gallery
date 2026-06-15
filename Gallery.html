@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+<link rel="stylesheet" href="Gallery.css">
+</head>
+<body>
+
+<h1>My Image Gallery</h1>
+
+<div class="filters">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="pics"> Snap</button>
+  <button class="filter-btn"  data-filter="WhatsApp">WhatsApp</button>
+  <button class="filter-btn" data-filter="facebook">Facebook</button>
+  <button class="filter-btn" data-filter="university">University</button>
+</div>
+
+<div class="gallery" id="gallery">
+  <div class="gallery-item" data-category="university">
+    <img src="uni1.jpg">
+    <div class="overlay"></div>
+  </div>
+  
+  <div class="gallery-item" data-category="university">
+    <img src="uni2.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  <div class="gallery-item" data-category="university">
+    <img src="uni3.jpg" >
+    <div class="overlay"></div>
+    
+  </div>        
+    
+    <div class="gallery-item" data-category="university">
+    <img src="uni4.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="university">
+    <img src="uni5.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="university">
+    <img src="uni6.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="WhatsApp">
+    <img src="wa1.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="WhatsApp">
+    <img src="wa2.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+
+  <div class="gallery-item" data-category="WhatsApp">
+    <img src="wa3.jpg" >
+    <div class="overlay"></div>
+  </div>
+
+  
+  <div class="gallery-item" data-category="WhatsApp">
+    <img src="wa4.jpg">
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="WhatsApp">
+    <img src="wa5.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="WhatsApp">
+    <img src="wa6.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="facebook">
+    <img src="fb1.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="facebook">
+    <img src="fb2.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="facebook">
+    <img src="fb3.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="facebook">
+    <img src="fb4.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="facebook">
+    <img src="fb5.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="facebook">
+    <img src="fb6.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  
+  <div class="gallery-item" data-category="pics">
+    <img src="p1.png" >
+    <div class="overlay"></div>
+  </div>
+  <div class="gallery-item" data-category="pics">
+    <img src="p2.jpg" >
+    <div class="overlay"></div>
+  </div>
+  <div class="gallery-item" data-category="pics">
+    <img src="p3.jpg" >
+    <div class="overlay"></div>
+  </div>
+  <div class="gallery-item" data-category="pics">
+    <img src="p4.jpg" >
+    <div class="overlay"></div>
+  </div>
+  
+  <div class="gallery-item" data-category="pics"> 
+    <img src="p5.jpg" >
+    <div class="overlay"></div>
+  </div>
+  <div class="gallery-item" data-category="pics">
+    <img src="p6.jpg" >
+    <div class="overlay"></div>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="close" id="close">&times;</span>
+  <span class="prev" id="prev">❮</span>
+  <span class="next" id="next">❯</span>
+  <img id="lightbox-img" src="" alt="">
+  <div class="image-counter" id="counter">1 / 8</div>
+</div>
+
+<script src="Gallery.js"></script>
+
+</body>
+</html>
